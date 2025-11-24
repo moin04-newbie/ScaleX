@@ -39,14 +39,14 @@ const Services = () => {
             <div className='flex gap-6 lg:gap-8'>
               <span className="text-gray-400 text-lg lg:text-2xl font-heading tracking-wide block mb-4">02</span>
               <h2 className="text-[8vw] md:text-6xl font-heading font-bold leading-[1]">
-                  Shopify Development
+                Website Development
               </h2>
             </div>
 
             {/* Right side */}
             <div className="flex items-center">
               <p className="text-lg lg:text-xl leading-relaxed">
-                  Currently expanding my skills in Shopify development — exploring custom themes, dynamic product layouts, and performance optimization. I'm focused on blending Shopify's flexibility with my interactive frontend style to build engaging, conversion-focused stores.
+                  Currently expanding my skills in Website development — exploring custom themes, dynamic product layouts, and performance optimization. I'm focused on blending Website's flexibility with my interactive frontend style to build engaging, conversion-focused stores.
               </p>
             </div>
 
@@ -69,6 +69,7 @@ const Services = () => {
                   Designing strong brand identities through storytelling, motion, and visual design that connect with audiences. From logos to complete digital systems, I focus on creating brands that feel consistent, expressive, and memorable.
               </p>
             </div>
+            
 
           </div>
         </div>

@@ -1,5 +1,6 @@
 import React, { useRef } from 'react'
 import GradientButton from '../components/GradientButton'
+import CenteredNavbar from '../components/CenteredNavbar'
 import { gsap } from "gsap";
 import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -86,12 +87,13 @@ const Hero = () => {
 
   return (
     <>
+      <CenteredNavbar />
       <div ref={heroRef} className='relative overflow-hidden z-0'>
 
         {/* Text container */}
         <div className="main-container h-screen flex flex-col lg:justify-center items-start lg:py-12 max-lg:pt-40">
-          <h1 className="text-3xl lg:text-[3.2vw] uppercase font-heading font-semibold">Raman Pandhare</h1>
-          <h2 className="text-6xl lg:text-[8vw] font-heading font-bold leading-[1] tracking-tight mt-3 mb-6">Web Developer <br/> & <span className='text-stroke'> Designer </span></h2>
+          <h1 className="text-3xl lg:text-[3.2vw] uppercase font-heading font-semibold">ScaleXStudio</h1>
+          <h2 className="text-6xl lg:text-[8vw] font-heading font-bold leading-[1] tracking-tight mt-3 mb-6">We Specialize in <br/> & <span className='text-stroke'>stunning your brand </span></h2>
           <GradientButton text="Let's Talk" link="mailto:ramanpandhare10@mail.com" className="gradient-btn" />
         </div>
 

@@ -2,6 +2,7 @@ import adidasSphereImage from '../assets/images/Adidas Sphere.png';
 import supplySnapImage from '../assets/images/Supply snap.png';
 import smartEDImage from '../assets/images/SmartED.png';
 import nextWaveImage from '../assets/images/x.png';
+import hospitalpageImage from '../assets/hospital.png';
 
 const projects = [
   {
@@ -27,7 +28,13 @@ const projects = [
     name: "NextWave",
     image: nextWaveImage,
     link: "https://raman-s-future.vercel.app/"
-  }
+  },    
+  {
+    id: 5,
+    name: "Hospital Website",
+    image: hospitalpageImage,
+    link: "https://hospital-website-five.vercel.app/"
+  },
 ];
 
 export default projects;

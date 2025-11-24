@@ -50,7 +50,7 @@ const Navbar = () => {
         {/* Menu links */}
         <Link to="/" className='menu-link'>Home</Link>
         <Link to="/projects" className='menu-link'>Projects</Link>
-        <a href="mailto: ramanpandhare10@gmail.com" className='menu-link'>Contact</a>
+        <a href="mailto: scalexstudio@gmail.com" className='menu-link'>Contact</a>
       </div>
     </>
   )
